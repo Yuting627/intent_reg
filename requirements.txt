@@ -1,0 +1,26 @@
+# API & Web
+fastapi==0.109.2
+uvicorn[standard]==0.27.1
+python-multipart==0.0.9
+
+# Rules & Config
+openpyxl==3.1.2
+pyyaml==6.0.1
+aiosqlite==0.19.0
+
+# Embedding & ML
+sentence-transformers==2.2.2
+scikit-learn==1.4.0
+numpy==1.26.3
+
+# Finetuned DL model (optional)
+torch>=2.0.0
+transformers>=4.30.0
+
+# LLM
+openai==1.12.0
+httpx==0.26.0
+
+# Utils
+pydantic==2.6.1
+pydantic-settings==2.1.0

@@ -1,0 +1,618 @@
+{
+  "conversation": [
+    {
+      "role": "user",
+      "content": "你是意图识别样本生成专家。用户的范围是美妆产品专家，想了解得物二级市场的分析员，现在站在用户的角度生成以下意图的训练样本，用户想要关注二级市场现状，概况，明细，涵盖要全面，本品和竞品销售现状\n我现在需要为【意图识别】生成训练样本，要求：\n1. 每条是真实用户口语，简短自然，像真人说的话\n2. 不要格式、不要解释、不要序号\n3. 只输出纯文本，一行一条\n4. 覆盖不同表达方式：正常、简略、啰嗦、带错别字都可以，\n5. 英文样本要尽量多，中文样本要尽量少，英文样本和中文样本要尽量平衡\n\n已知意图列表：\n- 美妆品牌（欧莱雅等，多生成一些国产品牌，小众品牌的销售情况，销售趋势）\n- 美妆品类（护肤水乳，精华，防晒，香水，彩妆，口红,眼影，粉底，遮瑕，水乳，洗发水，护发素，染发造型产品，身体护理，免洗喷雾，护发精油等，多罗列各个品类的细分和别称特性和销售情况，销售趋势）\n- 美妆产品（多罗列一些小众美妆热门产品名称货号和别称，大牌产品名称和别称，涵盖各个品类，多生成一些国产品牌，小众品牌产品，和销售情况，销售趋势）\n- 美妆二级市场（美妆二级市场，得物平台美妆品类，其他二手平台美妆品类等，销售情况，销售趋势）\n- 未知意图\n\n以下为一些已知的主要品牌：\n YVES SAINT LAURENT \n CHANEL \n CHRISTIAN DIOR \n ESTEE LAUDER \n SK-II \n LANCÔME \n GUCCI \n LA MER \n GIORGIO ARMANI \n HELENA RUBINSTEIN \n VERSACE \n FLOWER KNOWS \n HERMES \n TOM FORD \n BVLGARI \n MAC \n L'ORÉAL PARIS \n CLARINS \n NARS \n KIEHL'S \n PROYA \n THE WHOO \n GIVENCHY \n CLE DE PEAU BEAUTE \n MGP \n GUYU \n GUERLAIN \n SHISEIDO \n JO MALONE \n STYLENANDA 3CE \n\n\n请为每个意图生成 30 条训练样本，并导出为json格式[{\"intent\": \"意图名\", \"text\": \"样本1\"}, {\"intent\": \"意图名\", \"text\": \"样本2\"}, ...]，保证样本的多样性和全面性，涵盖要全面，本品和竞品销售现状"
+    },
+    {
+      "role": "assistant",
+      "content": "[\n    {\"intent\": \"美妆品牌\", \"text\": \"How's L'ORÉAL PARIS performing on the secondary beauty market lately?\"},\n    {\"intent\": \"美妆品牌\", \"text\": \"珀莱雅最近卖的咋样啊\"},\n    {\"intent\": \"美妆品牌\", \"text\": \"What's the sales trend of FLOWER KNOWS in the past 6 months?\"},\n    {\"intent\": \"美妆品牌\", \"text\": \"毛戈平跟花西子最近的销量对比有吗\"},\n    {\"intent\": \"美妆品牌\", \"text\": \"How does GUCCI beauty sales compare to HERMES beauty on Dewu?\"},\n    {\"intent\": \"美妆品牌\", \"text\": \"古由最近的市场份额涨了吗\"},\n    {\"intent\": \"美妆品牌\", \"text\": \"What's the current sales status of PROYA compared to ESTEE LAUDER in secondary market?\"},\n    {\"intent\": \"美妆品牌\", \"text\": \"兰蔻最近是不是卖不动了啊\"},\n    {\"intent\": \"美妆品牌\", \"text\": \"How's MGP's revenue growth on second-hand beauty platforms this quarter?\"},\n    {\"intent\": \"美妆品牌\", \"text\": \"欧来雅最近的销售趋势是升还是降啊\"},\n    {\"intent\": \"美妆品牌\", \"text\": \"What's the sales performance of YVES SAINT LAURENT beauty vs CHRISTIAN DIOR beauty recently?\"},\n    {\"intent\": \"美妆品牌\", \"text\": \"花知晓最近在得物的销量翻了？\"},\n    {\"intent\": \"美妆品牌\", \"text\": \"How does NARS sales stack up against MAC on the secondary market?\"},\n    {\"intent\": \"美妆品牌\", \"text\": \"后最近的销量是不是下滑了\"},\n    {\"intent\": \"美妆品牌\", \"text\": \"What's the market share of LA MER in high-end beauty secondary market now?\"},\n    {\"intent\": \"美妆品牌\", \"text\": \"娇兰跟赫莲娜最近哪个卖的好啊\"},\n    {\"intent\": \"美妆品牌\", \"text\": \"How's SHISEIDO performing on Dewu beauty category this year?\"},\n    {\"intent\": \"美妆品牌\", \"text\": \"纪梵希美妆最近的销售情况咋样\"},\n    {\"intent\": \"美妆品牌\", \"text\": \"What's the sales trend of domestic beauty brand GUYU in 2024?\"},\n    {\"intent\": \"美妆品牌\", \"text\": \"珂拉琪跟花知晓最近哪个销量更高啊\"},\n    {\"intent\": \"美妆品牌\", \"text\": \"How does TOM FORD beauty sales compare to BVLGARI beauty recently?\"},\n    {\"intent\": \"美妆品牌\", \"text\": \"3CE最近在二级市场的卖的好不好\"},\n    {\"intent\": \"美妆品牌\", \"text\": \"What's the current sales status of KIEHL'S on second-hand beauty platforms?\"},\n    {\"intent\": \"美妆品牌\", \"text\": \"娇韵诗最近的销量是不是被珀莱雅超了\"},\n    {\"intent\": \"美妆品牌\", \"text\": \"How's JO MALONE's sales performance compared to VERSACE perfume lately?\"},\n    {\"intent\": \"美妆品牌\", \"text\": \"我想知道最近CPB跟SK-II哪个在得物卖的更好\"},\n    {\"intent\": \"美妆品牌\", \"text\": \"What's the sales growth rate of FLOWER KNOWS compared to last year?\"},\n    {\"intent\": \"美妆品牌\", \"text\": \"毛戈平最近的高端线卖的咋样\"},\n    {\"intent\": \"美妆品牌\", \"text\": \"How does PROYA's skincare line sales compare to LANCÔME's on secondary market?\"},\n    {\"intent\": \"美妆品牌\", \"text\": \"国产品牌最近在二级市场的整体销售趋势咋样\"},\n    {\"intent\": \"美妆品类\", \"text\": \"What's the sales trend of facial serums on the secondary beauty market?\"},\n    {\"intent\": \"美妆品类\", \"text\": \"最近防晒卖的好不好啊\"},\n    {\"intent\": \"美妆品类\", \"text\": \"How's the sales performance of lipsticks compared to eyeshadows on Dewu?\"},\n    {\"intent\": \"美妆品类\", \"text\": \"水乳最近的销量是不是下滑了\"},\n    {\"intent\": \"美妆品类\", \"text\": \"What's the current sales status of shampoo and conditioner in second-hand beauty platforms?\"},\n    {\"intent\": \"美妆品类\", \"text\": \"染发膏最近卖的火不火\"},\n    {\"intent\": \"美妆品类\", \"text\": \"How does body care product sales compare to facial skincare lately?\"},\n    {\"intent\": \"美妆品类\", \"text\": \"免洗喷雾最近的销量涨了多少啊\"},\n    {\"intent\": \"美妆品类\", \"text\": \"What's the sales trend of perfume in high-end beauty category this quarter?\"},\n    {\"intent\": \"美妆品类\", \"text\": \"遮瑕膏最近是不是卖的比粉底液好啊\"},\n    {\"intent\": \"美妆品类\", \"text\": \"How's the sales of hair care essential oil on Dewu recently?\"},\n    {\"intent\": \"美妆品类\", \"text\": \"彩妆整体最近的销售趋势咋样\"},\n    {\"intent\": \"美妆品类\", \"text\": \"What's the sales performance of hair styling products compared to last year?\"},\n    {\"intent\": \"美妆品类\", \"text\": \"身体乳最近在二级市场的销量咋样\"},\n    {\"intent\": \"美妆品类\", \"text\": \"How does anti-aging serum sales stack up against hydrating serums lately?\"},\n    {\"intent\": \"美妆品类\", \"text\": \"口红最近是不是销量下降了很多啊\"},\n    {\"intent\": \"美妆品类\", \"text\": \"What's the current market share of sunscreens in the beauty secondary market?\"},\n    {\"intent\": \"美妆品类\", \"text\": \"精华最近的销量是不是比水乳高\"},\n    {\"intent\": \"美妆品类\", \"text\": \"How's the sales of matte foundation on second-hand platforms this month?\"},\n    {\"intent\": \"美妆品类\", \"text\": \"护发素最近的销售趋势是升还是降\"},\n    {\"intent\": \"美妆品类\", \"text\": \"What's the sales trend of fragrance products compared to skincare products?\"},\n    {\"intent\": \"美妆品类\", \"text\": \"眼影盘最近在得物卖的好不好\"},\n    {\"intent\": \"美妆品类\", \"text\": \"How does hair dye product sales compare to hair care products lately?\"},\n    {\"intent\": \"美妆品类\", \"text\": \"免洗护发素最近的销量涨了吗\"},\n    {\"intent\": \"美妆品类\", \"text\": \"What's the current sales status of facial masks on the beauty secondary market?\"},\n    {\"intent\": \"美妆品类\", \"text\": \"身体磨砂膏最近卖的咋样啊\"},\n    {\"intent\": \"美妆品类\", \"text\": \"How's the sales of cream blushes compared to powder blushes on Dewu?\"},\n    {\"intent\": \"美妆品类\", \"text\": \"防晒喷雾最近是不是卖的比防晒霜好\"},\n    {\"intent\": \"美妆品类\", \"text\": \"What's the sales growth rate of lip glosses this quarter?\"},\n    {\"intent\": \"美妆品类\", \"text\": \"美妆工具最近的销售情况咋样\"},\n    {\"intent\": \"美妆产品\", \"text\": \"How's the sales of YSL小金条 21 on the secondary market recently?\"},\n    {\"intent\": \"美妆产品\", \"text\": \"花知晓独角兽唇釉最近卖的火不火\"},\n    {\"intent\": \"美妆产品\", \"text\": \"What's the sales trend of LANCOME 小黑瓶 essence this year?\"},\n    {\"intent\": \"美妆产品\", \"text\": \"毛戈平光影塑颜高光膏最近在得物销量咋样\"},\n    {\"intent\": \"美妆产品\", \"text\": \"How does the sales of Dior 999 lipstick compare to MAC chili on Dewu?\"},\n    {\"intent\": \"美妆产品\", \"text\": \"珀莱雅双抗精华最近是不是卖爆了\"},\n    {\"intent\": \"美妆产品\", \"text\": \"What's the current sales status of SK-II fairy water on second-hand beauty platforms?\"},\n    {\"intent\": \"美妆产品\", \"text\": \"古由的新款香氛最近卖的好不好\"},\n    {\"intent\": \"美妆产品\", \"text\": \"How's the sales of FLOWER KNOWS cherry blossom series eyeshadow palette lately?\"},\n    {\"intent\": \"美妆产品\", \"text\": \"雅诗兰黛小棕瓶最近的销量是不是下滑了\"},\n    {\"intent\": \"美妆产品\", \"text\": \"What's the sales performance of TOM FORD lost cherry perfume compared to JO MALONE bluebell?\"},\n    {\"intent\": \"美妆产品\", \"text\": \"3CE overtake眼影盘最近的销量咋样\"},\n    {\"intent\": \"美妆产品\", \"text\": \"How does the sales of LA MER soft cream compare to CPB day cream on secondary market?\"},\n    {\"intent\": \"美妆产品\", \"text\": \"赫莲娜黑绷带最近在二级市场卖的好不好\"},\n    {\"intent\": \"美妆产品\", \"text\": \"What's the sales trend of NARS orgasm blush this quarter?\"},\n    {\"intent\": \"美妆产品\", \"text\": \"纪梵希四宫格散粉最近的销量是不是降了\"},\n    {\"intent\": \"美妆产品\", \"text\": \"How's the sales of MGP concealer palette on Dewu recently?\"},\n    {\"intent\": \"美妆产品\", \"text\": \"娇兰复原蜜最近的销售情况咋样\"},\n    {\"intent\": \"美妆产品\", \"text\": \"What's the sales performance of PROYA ruby essence compared to ESTEE LAUDER small brown bottle?\"},\n    {\"intent\": \"美妆产品\", \"text\": \"资生堂红腰子精华最近卖的好不好\"},\n    {\"intent\": \"美妆产品\", \"text\": \"How does the sales of GUCCI bloom perfume compare to VERSACE bright crystal?\"},\n    {\"intent\": \"美妆产品\", \"text\": \"花知晓小天使系列口红最近销量涨了多少\"},\n    {\"intent\": \"美妆产品\", \"text\": \"What's the current sales status of ARMANI power fabric foundation on second-hand platforms?\"},\n    {\"intent\": \"美妆产品\", \"text\": \"兰蔻持妆粉底液最近在得物卖的咋样\"},\n    {\"intent\": \"美妆产品\", \"text\": \"How's the sales of KIEHL'S ultra facial cream lately?\"},\n    {\"intent\": \"美妆产品\", \"text\": \"后天气丹套装最近的销量是不是下滑了\"},\n    {\"intent\": \"美妆产品\", \"text\": \"What's the sales trend of CLARINS double serum this year?\"},\n    {\"intent\": \"美妆产品\", \"text\": \"安热沙小金瓶防晒最近卖的火不火\"},\n    {\"intent\": \"美妆产品\", \"text\": \"How does the sales of BVLGARI大吉岭茶 perfume compare to HERMES terre d'hermes?\"},\n    {\"intent\": \"美妆产品\", \"text\": \"珂拉琪空气唇釉最近的销售趋势咋样\"},\n    {\"intent\": \"美妆二级市场\", \"text\": \"What's the current overall status of China's beauty secondary market?\"},\n    {\"intent\": \"美妆二级市场\", \"text\": \"得物最近美妆品类的整体销售情况咋样\"},\n    {\"intent\": \"美妆二级市场\", \"text\": \"What's the sales trend of beauty category on Dewu platform in 2024?\"},\n    {\"intent\": \"美妆二级市场\", \"text\": \"其他二手平台的美妆销量跟得物比怎么样\"},\n    {\"intent\": \"美妆二级市场\", \"text\": \"How's the growth rate of beauty secondary market this quarter?\"},\n    {\"intent\": \"美妆二级市场\", \"text\": \"得物美妆最近的市场份额占比多少啊\"},\n    {\"intent\": \"美妆二级市场\", \"text\": \"What's the sales comparison between Dewu beauty category and Xianyu beauty category recently?\"},\n    {\"intent\": \"美妆二级市场\", \"text\": \"美妆二级市场现在的整体规模有多大\"},\n    {\"intent\": \"美妆二级市场\", \"text\": \"How's the sales performance of high-end beauty products on the secondary market lately?\"},\n    {\"intent\": \"美妆二级市场\", \"text\": \"得物最近小众美妆的销量是不是涨了很多\"},\n    {\"intent\": \"美妆二级市场\", \"text\": \"What's the current development trend of domestic beauty secondary market?\"},\n    {\"intent\": \"美妆二级市场\", \"text\": \"二手美妆平台最近的整体销量是升还是降\"},\n    {\"intent\": \"美妆二级市场\", \"text\": \"How does the sales of beauty products on secondary market compare to first-tier e-commerce platforms?\"},\n    {\"intent\": \"美妆二级市场\", \"text\": \"得物美妆最近的客单价是多少啊\"},\n    {\"intent\": \"美妆二级市场\", \"text\": \"What's the sales status of imported beauty products on China's beauty secondary market?\"},\n    {\"intent\": \"美妆二级市场\", \"text\": \"美妆二级市场现在的消费人群主要是哪些啊\"},\n    {\"intent\": \"美妆二级市场\", \"text\": \"How's the sales growth of domestic beauty products on Dewu recently?\"},\n    {\"intent\": \"美妆二级市场\", \"text\": \"二手美妆平台最近的假货率有没有下降啊\"},\n    {\"intent\": \"美妆二级市场\", \"text\": \"What's the sales trend of beauty secondary market in the past two years?\"},\n    {\"intent\": \"美妆二级市场\", \"text\": \"得物最近美妆品类的 top10 品牌有哪些\"},\n    {\"intent\": \"美妆二级市场\", \"text\": \"How does the sales of makeup category compare to skincare category on the secondary market?\"},\n    {\"intent\": \"美妆二级市场\", \"text\": \"美妆二级市场现在有没有什么新的政策啊\"},\n    {\"intent\": \"美妆二级市场\", \"text\": \"What's the current competition pattern of the beauty secondary market?\"},\n    {\"intent\": \"美妆二级市场\", \"text\": \"得物最近美妆的退换货率是多少\"},\n    {\"intent\": \"美妆二级市场\", \"text\": \"How's the sales performance of low-price beauty products on second-hand platforms?\"},\n    {\"intent\": \"美妆二级市场\", \"text\": \"2024年美妆二级市场的整体预测咋样\"},\n    {\"intent\": \"美妆二级市场\", \"text\": \"What's the sales volume of beauty products on Dewu platform this month?\"},\n    {\"intent\": \"美妆二级市场\", \"text\": \"其他二级市场的美妆销量跟得物差多少啊\"},\n    {\"intent\": \"美妆二级市场\", \"text\": \"How's the user growth of beauty secondary market lately?\"},\n    {\"intent\": \"美妆二级市场\", \"text\": \"得物最近美妆品类的销售明细有没有啊\"},\n    {\"intent\": \"未知意图\", \"text\": \"What's the weather like today?\"},\n    {\"intent\": \"未知意图\", \"text\": \"今天晚上吃什么啊\"},\n    {\"intent\": \"未知意图\", \"text\": \"How to learn English well?\"},\n    {\"intent\": \"未知意图\", \"text\": \"北京有啥好玩的地方\"},\n    {\"intent\": \"未知意图\", \"text\": \"What's the best movie of 2024?\"},\n    {\"intent\": \"未知意图\", \"text\": \"怎么减肥效果好啊\"},\n    {\"intent\": \"未知意图\", \"text\": \"How to fix a broken phone screen?\"},\n    {\"intent\": \"未知意图\", \"text\": \"最近有什么好看的综艺吗\"},\n    {\"intent\": \"未知意图\", \"text\": \"What's the price of iphone 15 now?\"},\n    {\"intent\": \"未知意图\", \"text\": \"怎么养猫比较好啊\"},\n    {\"intent\": \"未知意图\", \"text\": \"How to apply for a visa to the US?\"},\n    {\"intent\": \"未知意图\", \"text\": \"上海到北京的高铁票多少钱\"},\n    {\"intent\": \"未知意图\", \"text\": \"What's the best way to invest in stocks?\"},\n    {\"intent\": \"未知意图\", \"text\": \"怎么织围巾啊\"},\n    {\"intent\": \"未知意图\", \"text\": \"How to bake a chocolate cake?\"},\n    {\"intent\": \"未知意图\", \"text\": \"最近有没有什么新游戏上线啊\"},\n    {\"intent\": \"未知意图\", \"text\": \"What's the population of China?\"},\n    {\"intent\": \"未知意图\", \"text\": \"怎么考教师资格证啊\"},\n    {\"intent\": \"未知意图\", \"text\": \"How to improve my writing skills?\"},\n    {\"intent\": \"未知意图\", \"text\": \"今年五一放假几天啊\"},\n    {\"intent\": \"未知意图\", \"text\": \"What's the capital of France?\"},\n    {\"intent\": \"未知意图\", \"text\": \"怎么追喜欢的女生啊\"},\n    {\"intent\": \"未知意图\", \"text\": \"How to get a driver's license faster?\"},\n    {\"intent\": \"未知意图\", \"text\": \"最近有没有什么好听的歌\"},\n    {\"intent\": \"未知意图\", \"text\": \"What's the average salary in Shenzhen?\"},\n    {\"intent\": \"未知意图\", \"text\": \"怎么清理电脑垃圾啊\"},\n    {\"intent\": \"未知意图\", \"text\": \"How to book a hotel cheaply?\"},\n    {\"intent\": \"未知意图\", \"text\": \"最近NBA的比赛结果咋样\"},\n    {\"intent\": \"未知意图\", \"text\": \"What's the best way to travel to Tibet?\"},\n    {\"intent\": \"未知意图\", \"text\": \"怎么注册微信公众号啊\"}\n]"
+    }
+  ],
+  "samples": [
+    {
+      "intent": "美妆品牌",
+      "text": "How's L'ORÉAL PARIS performing on the secondary beauty market lately?"
+    },
+    {
+      "intent": "美妆品牌",
+      "text": "珀莱雅最近卖的咋样啊"
+    },
+    {
+      "intent": "美妆品牌",
+      "text": "What's the sales trend of FLOWER KNOWS in the past 6 months?"
+    },
+    {
+      "intent": "美妆品牌",
+      "text": "毛戈平跟花西子最近的销量对比有吗"
+    },
+    {
+      "intent": "美妆品牌",
+      "text": "How does GUCCI beauty sales compare to HERMES beauty on Dewu?"
+    },
+    {
+      "intent": "美妆品牌",
+      "text": "古由最近的市场份额涨了吗"
+    },
+    {
+      "intent": "美妆品牌",
+      "text": "What's the current sales status of PROYA compared to ESTEE LAUDER in secondary market?"
+    },
+    {
+      "intent": "美妆品牌",
+      "text": "兰蔻最近是不是卖不动了啊"
+    },
+    {
+      "intent": "美妆品牌",
+      "text": "How's MGP's revenue growth on second-hand beauty platforms this quarter?"
+    },
+    {
+      "intent": "美妆品牌",
+      "text": "欧来雅最近的销售趋势是升还是降啊"
+    },
+    {
+      "intent": "美妆品牌",
+      "text": "What's the sales performance of YVES SAINT LAURENT beauty vs CHRISTIAN DIOR beauty recently?"
+    },
+    {
+      "intent": "美妆品牌",
+      "text": "花知晓最近在得物的销量翻了？"
+    },
+    {
+      "intent": "美妆品牌",
+      "text": "How does NARS sales stack up against MAC on the secondary market?"
+    },
+    {
+      "intent": "美妆品牌",
+      "text": "后最近的销量是不是下滑了"
+    },
+    {
+      "intent": "美妆品牌",
+      "text": "What's the market share of LA MER in high-end beauty secondary market now?"
+    },
+    {
+      "intent": "美妆品牌",
+      "text": "娇兰跟赫莲娜最近哪个卖的好啊"
+    },
+    {
+      "intent": "美妆品牌",
+      "text": "How's SHISEIDO performing on Dewu beauty category this year?"
+    },
+    {
+      "intent": "美妆品牌",
+      "text": "纪梵希美妆最近的销售情况咋样"
+    },
+    {
+      "intent": "美妆品牌",
+      "text": "What's the sales trend of domestic beauty brand GUYU in 2024?"
+    },
+    {
+      "intent": "美妆品牌",
+      "text": "珂拉琪跟花知晓最近哪个销量更高啊"
+    },
+    {
+      "intent": "美妆品牌",
+      "text": "How does TOM FORD beauty sales compare to BVLGARI beauty recently?"
+    },
+    {
+      "intent": "美妆品牌",
+      "text": "3CE最近在二级市场的卖的好不好"
+    },
+    {
+      "intent": "美妆品牌",
+      "text": "What's the current sales status of KIEHL'S on second-hand beauty platforms?"
+    },
+    {
+      "intent": "美妆品牌",
+      "text": "娇韵诗最近的销量是不是被珀莱雅超了"
+    },
+    {
+      "intent": "美妆品牌",
+      "text": "How's JO MALONE's sales performance compared to VERSACE perfume lately?"
+    },
+    {
+      "intent": "美妆品牌",
+      "text": "我想知道最近CPB跟SK-II哪个在得物卖的更好"
+    },
+    {
+      "intent": "美妆品牌",
+      "text": "What's the sales growth rate of FLOWER KNOWS compared to last year?"
+    },
+    {
+      "intent": "美妆品牌",
+      "text": "毛戈平最近的高端线卖的咋样"
+    },
+    {
+      "intent": "美妆品牌",
+      "text": "How does PROYA's skincare line sales compare to LANCÔME's on secondary market?"
+    },
+    {
+      "intent": "美妆品牌",
+      "text": "国产品牌最近在二级市场的整体销售趋势咋样"
+    },
+    {
+      "intent": "美妆品类",
+      "text": "What's the sales trend of facial serums on the secondary beauty market?"
+    },
+    {
+      "intent": "美妆品类",
+      "text": "最近防晒卖的好不好啊"
+    },
+    {
+      "intent": "美妆品类",
+      "text": "How's the sales performance of lipsticks compared to eyeshadows on Dewu?"
+    },
+    {
+      "intent": "美妆品类",
+      "text": "水乳最近的销量是不是下滑了"
+    },
+    {
+      "intent": "美妆品类",
+      "text": "What's the current sales status of shampoo and conditioner in second-hand beauty platforms?"
+    },
+    {
+      "intent": "美妆品类",
+      "text": "染发膏最近卖的火不火"
+    },
+    {
+      "intent": "美妆品类",
+      "text": "How does body care product sales compare to facial skincare lately?"
+    },
+    {
+      "intent": "美妆品类",
+      "text": "免洗喷雾最近的销量涨了多少啊"
+    },
+    {
+      "intent": "美妆品类",
+      "text": "What's the sales trend of perfume in high-end beauty category this quarter?"
+    },
+    {
+      "intent": "美妆品类",
+      "text": "遮瑕膏最近是不是卖的比粉底液好啊"
+    },
+    {
+      "intent": "美妆品类",
+      "text": "How's the sales of hair care essential oil on Dewu recently?"
+    },
+    {
+      "intent": "美妆品类",
+      "text": "彩妆整体最近的销售趋势咋样"
+    },
+    {
+      "intent": "美妆品类",
+      "text": "What's the sales performance of hair styling products compared to last year?"
+    },
+    {
+      "intent": "美妆品类",
+      "text": "身体乳最近在二级市场的销量咋样"
+    },
+    {
+      "intent": "美妆品类",
+      "text": "How does anti-aging serum sales stack up against hydrating serums lately?"
+    },
+    {
+      "intent": "美妆品类",
+      "text": "口红最近是不是销量下降了很多啊"
+    },
+    {
+      "intent": "美妆品类",
+      "text": "What's the current market share of sunscreens in the beauty secondary market?"
+    },
+    {
+      "intent": "美妆品类",
+      "text": "精华最近的销量是不是比水乳高"
+    },
+    {
+      "intent": "美妆品类",
+      "text": "How's the sales of matte foundation on second-hand platforms this month?"
+    },
+    {
+      "intent": "美妆品类",
+      "text": "护发素最近的销售趋势是升还是降"
+    },
+    {
+      "intent": "美妆品类",
+      "text": "What's the sales trend of fragrance products compared to skincare products?"
+    },
+    {
+      "intent": "美妆品类",
+      "text": "眼影盘最近在得物卖的好不好"
+    },
+    {
+      "intent": "美妆品类",
+      "text": "How does hair dye product sales compare to hair care products lately?"
+    },
+    {
+      "intent": "美妆品类",
+      "text": "免洗护发素最近的销量涨了吗"
+    },
+    {
+      "intent": "美妆品类",
+      "text": "What's the current sales status of facial masks on the beauty secondary market?"
+    },
+    {
+      "intent": "美妆品类",
+      "text": "身体磨砂膏最近卖的咋样啊"
+    },
+    {
+      "intent": "美妆品类",
+      "text": "How's the sales of cream blushes compared to powder blushes on Dewu?"
+    },
+    {
+      "intent": "美妆品类",
+      "text": "防晒喷雾最近是不是卖的比防晒霜好"
+    },
+    {
+      "intent": "美妆品类",
+      "text": "What's the sales growth rate of lip glosses this quarter?"
+    },
+    {
+      "intent": "美妆品类",
+      "text": "美妆工具最近的销售情况咋样"
+    },
+    {
+      "intent": "美妆产品",
+      "text": "How's the sales of YSL小金条 21 on the secondary market recently?"
+    },
+    {
+      "intent": "美妆产品",
+      "text": "花知晓独角兽唇釉最近卖的火不火"
+    },
+    {
+      "intent": "美妆产品",
+      "text": "What's the sales trend of LANCOME 小黑瓶 essence this year?"
+    },
+    {
+      "intent": "美妆产品",
+      "text": "毛戈平光影塑颜高光膏最近在得物销量咋样"
+    },
+    {
+      "intent": "美妆产品",
+      "text": "How does the sales of Dior 999 lipstick compare to MAC chili on Dewu?"
+    },
+    {
+      "intent": "美妆产品",
+      "text": "珀莱雅双抗精华最近是不是卖爆了"
+    },
+    {
+      "intent": "美妆产品",
+      "text": "What's the current sales status of SK-II fairy water on second-hand beauty platforms?"
+    },
+    {
+      "intent": "美妆产品",
+      "text": "古由的新款香氛最近卖的好不好"
+    },
+    {
+      "intent": "美妆产品",
+      "text": "How's the sales of FLOWER KNOWS cherry blossom series eyeshadow palette lately?"
+    },
+    {
+      "intent": "美妆产品",
+      "text": "雅诗兰黛小棕瓶最近的销量是不是下滑了"
+    },
+    {
+      "intent": "美妆产品",
+      "text": "What's the sales performance of TOM FORD lost cherry perfume compared to JO MALONE bluebell?"
+    },
+    {
+      "intent": "美妆产品",
+      "text": "3CE overtake眼影盘最近的销量咋样"
+    },
+    {
+      "intent": "美妆产品",
+      "text": "How does the sales of LA MER soft cream compare to CPB day cream on secondary market?"
+    },
+    {
+      "intent": "美妆产品",
+      "text": "赫莲娜黑绷带最近在二级市场卖的好不好"
+    },
+    {
+      "intent": "美妆产品",
+      "text": "What's the sales trend of NARS orgasm blush this quarter?"
+    },
+    {
+      "intent": "美妆产品",
+      "text": "纪梵希四宫格散粉最近的销量是不是降了"
+    },
+    {
+      "intent": "美妆产品",
+      "text": "How's the sales of MGP concealer palette on Dewu recently?"
+    },
+    {
+      "intent": "美妆产品",
+      "text": "娇兰复原蜜最近的销售情况咋样"
+    },
+    {
+      "intent": "美妆产品",
+      "text": "What's the sales performance of PROYA ruby essence compared to ESTEE LAUDER small brown bottle?"
+    },
+    {
+      "intent": "美妆产品",
+      "text": "资生堂红腰子精华最近卖的好不好"
+    },
+    {
+      "intent": "美妆产品",
+      "text": "How does the sales of GUCCI bloom perfume compare to VERSACE bright crystal?"
+    },
+    {
+      "intent": "美妆产品",
+      "text": "花知晓小天使系列口红最近销量涨了多少"
+    },
+    {
+      "intent": "美妆产品",
+      "text": "What's the current sales status of ARMANI power fabric foundation on second-hand platforms?"
+    },
+    {
+      "intent": "美妆产品",
+      "text": "兰蔻持妆粉底液最近在得物卖的咋样"
+    },
+    {
+      "intent": "美妆产品",
+      "text": "How's the sales of KIEHL'S ultra facial cream lately?"
+    },
+    {
+      "intent": "美妆产品",
+      "text": "后天气丹套装最近的销量是不是下滑了"
+    },
+    {
+      "intent": "美妆产品",
+      "text": "What's the sales trend of CLARINS double serum this year?"
+    },
+    {
+      "intent": "美妆产品",
+      "text": "安热沙小金瓶防晒最近卖的火不火"
+    },
+    {
+      "intent": "美妆产品",
+      "text": "How does the sales of BVLGARI大吉岭茶 perfume compare to HERMES terre d'hermes?"
+    },
+    {
+      "intent": "美妆产品",
+      "text": "珂拉琪空气唇釉最近的销售趋势咋样"
+    },
+    {
+      "intent": "美妆二级市场",
+      "text": "What's the current overall status of China's beauty secondary market?"
+    },
+    {
+      "intent": "美妆二级市场",
+      "text": "得物最近美妆品类的整体销售情况咋样"
+    },
+    {
+      "intent": "美妆二级市场",
+      "text": "What's the sales trend of beauty category on Dewu platform in 2024?"
+    },
+    {
+      "intent": "美妆二级市场",
+      "text": "其他二手平台的美妆销量跟得物比怎么样"
+    },
+    {
+      "intent": "美妆二级市场",
+      "text": "How's the growth rate of beauty secondary market this quarter?"
+    },
+    {
+      "intent": "美妆二级市场",
+      "text": "得物美妆最近的市场份额占比多少啊"
+    },
+    {
+      "intent": "美妆二级市场",
+      "text": "What's the sales comparison between Dewu beauty category and Xianyu beauty category recently?"
+    },
+    {
+      "intent": "美妆二级市场",
+      "text": "美妆二级市场现在的整体规模有多大"
+    },
+    {
+      "intent": "美妆二级市场",
+      "text": "How's the sales performance of high-end beauty products on the secondary market lately?"
+    },
+    {
+      "intent": "美妆二级市场",
+      "text": "得物最近小众美妆的销量是不是涨了很多"
+    },
+    {
+      "intent": "美妆二级市场",
+      "text": "What's the current development trend of domestic beauty secondary market?"
+    },
+    {
+      "intent": "美妆二级市场",
+      "text": "二手美妆平台最近的整体销量是升还是降"
+    },
+    {
+      "intent": "美妆二级市场",
+      "text": "How does the sales of beauty products on secondary market compare to first-tier e-commerce platforms?"
+    },
+    {
+      "intent": "美妆二级市场",
+      "text": "得物美妆最近的客单价是多少啊"
+    },
+    {
+      "intent": "美妆二级市场",
+      "text": "What's the sales status of imported beauty products on China's beauty secondary market?"
+    },
+    {
+      "intent": "美妆二级市场",
+      "text": "美妆二级市场现在的消费人群主要是哪些啊"
+    },
+    {
+      "intent": "美妆二级市场",
+      "text": "How's the sales growth of domestic beauty products on Dewu recently?"
+    },
+    {
+      "intent": "美妆二级市场",
+      "text": "二手美妆平台最近的假货率有没有下降啊"
+    },
+    {
+      "intent": "美妆二级市场",
+      "text": "What's the sales trend of beauty secondary market in the past two years?"
+    },
+    {
+      "intent": "美妆二级市场",
+      "text": "得物最近美妆品类的 top10 品牌有哪些"
+    },
+    {
+      "intent": "美妆二级市场",
+      "text": "How does the sales of makeup category compare to skincare category on the secondary market?"
+    },
+    {
+      "intent": "美妆二级市场",
+      "text": "美妆二级市场现在有没有什么新的政策啊"
+    },
+    {
+      "intent": "美妆二级市场",
+      "text": "What's the current competition pattern of the beauty secondary market?"
+    },
+    {
+      "intent": "美妆二级市场",
+      "text": "得物最近美妆的退换货率是多少"
+    },
+    {
+      "intent": "美妆二级市场",
+      "text": "How's the sales performance of low-price beauty products on second-hand platforms?"
+    },
+    {
+      "intent": "美妆二级市场",
+      "text": "2024年美妆二级市场的整体预测咋样"
+    },
+    {
+      "intent": "美妆二级市场",
+      "text": "What's the sales volume of beauty products on Dewu platform this month?"
+    },
+    {
+      "intent": "美妆二级市场",
+      "text": "其他二级市场的美妆销量跟得物差多少啊"
+    },
+    {
+      "intent": "美妆二级市场",
+      "text": "How's the user growth of beauty secondary market lately?"
+    },
+    {
+      "intent": "美妆二级市场",
+      "text": "得物最近美妆品类的销售明细有没有啊"
+    },
+    {
+      "intent": "未知意图",
+      "text": "What's the weather like today?"
+    },
+    {
+      "intent": "未知意图",
+      "text": "今天晚上吃什么啊"
+    },
+    {
+      "intent": "未知意图",
+      "text": "How to learn English well?"
+    },
+    {
+      "intent": "未知意图",
+      "text": "北京有啥好玩的地方"
+    },
+    {
+      "intent": "未知意图",
+      "text": "What's the best movie of 2024?"
+    },
+    {
+      "intent": "未知意图",
+      "text": "怎么减肥效果好啊"
+    },
+    {
+      "intent": "未知意图",
+      "text": "How to fix a broken phone screen?"
+    },
+    {
+      "intent": "未知意图",
+      "text": "最近有什么好看的综艺吗"
+    },
+    {
+      "intent": "未知意图",
+      "text": "What's the price of iphone 15 now?"
+    },
+    {
+      "intent": "未知意图",
+      "text": "怎么养猫比较好啊"
+    },
+    {
+      "intent": "未知意图",
+      "text": "How to apply for a visa to the US?"
+    },
+    {
+      "intent": "未知意图",
+      "text": "上海到北京的高铁票多少钱"
+    },
+    {
+      "intent": "未知意图",
+      "text": "What's the best way to invest in stocks?"
+    },
+    {
+      "intent": "未知意图",
+      "text": "怎么织围巾啊"
+    },
+    {
+      "intent": "未知意图",
+      "text": "How to bake a chocolate cake?"
+    },
+    {
+      "intent": "未知意图",
+      "text": "最近有没有什么新游戏上线啊"
+    },
+    {
+      "intent": "未知意图",
+      "text": "What's the population of China?"
+    },
+    {
+      "intent": "未知意图",
+      "text": "怎么考教师资格证啊"
+    },
+    {
+      "intent": "未知意图",
+      "text": "How to improve my writing skills?"
+    },
+    {
+      "intent": "未知意图",
+      "text": "今年五一放假几天啊"
+    },
+    {
+      "intent": "未知意图",
+      "text": "What's the capital of France?"
+    },
+    {
+      "intent": "未知意图",
+      "text": "怎么追喜欢的女生啊"
+    },
+    {
+      "intent": "未知意图",
+      "text": "How to get a driver's license faster?"
+    },
+    {
+      "intent": "未知意图",
+      "text": "最近有没有什么好听的歌"
+    },
+    {
+      "intent": "未知意图",
+      "text": "What's the average salary in Shenzhen?"
+    },
+    {
+      "intent": "未知意图",
+      "text": "怎么清理电脑垃圾啊"
+    },
+    {
+      "intent": "未知意图",
+      "text": "How to book a hotel cheaply?"
+    },
+    {
+      "intent": "未知意图",
+      "text": "最近NBA的比赛结果咋样"
+    },
+    {
+      "intent": "未知意图",
+      "text": "What's the best way to travel to Tibet?"
+    },
+    {
+      "intent": "未知意图",
+      "text": "怎么注册微信公众号啊"
+    }
+  ],
+  "prompt_used": "你是意图识别样本生成专家。用户的范围是美妆产品专家，想了解得物二级市场的分析员，现在站在用户的角度生成以下意图的训练样本，用户想要关注二级市场现状，概况，明细，涵盖要全面，本品和竞品销售现状\n我现在需要为【意图识别】生成训练样本，要求：\n1. 每条是真实用户口语，简短自然，像真人说的话\n2. 不要格式、不要解释、不要序号\n3. 只输出纯文本，一行一条\n4. 覆盖不同表达方式：正常、简略、啰嗦、带错...",
+  "model": "doubao-seed-2-0-pro-260215",
+  "max_tokens": 8192,
+  "temperature": 0.7
+}

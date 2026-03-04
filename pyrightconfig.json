@@ -1,0 +1,7 @@
+{
+  "include": ["app", "scripts", "config"],
+  "extraPaths": ["."],
+  "reportMissingImports": "warning",
+  "reportMissingTypeStubs": false,
+  "pythonVersion": "3.10"
+}

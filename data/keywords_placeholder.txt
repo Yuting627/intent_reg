@@ -1,0 +1,2 @@
+# 将关键词放在 Excel 时使用（规则 keyword_source: excel）
+# 列名由 config.yaml 中 excel_intent_column / excel_keyword_column 指定

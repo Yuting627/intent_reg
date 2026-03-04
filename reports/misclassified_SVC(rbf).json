@@ -1,0 +1,260 @@
+[
+  {
+    "text": "怎么学化妆啊",
+    "true_intent": "未知意图",
+    "pred_intent": "美妆品类",
+    "confidence": 0.8163098218801923
+  },
+  {
+    "text": "我最近在做热门美妆产品的调研啊，就是那个赫莲娜的黑绷带，想问问你这个产品现在在得物还有其他二手美妆平台的价格啊销量啊还有竞品的情况咋样有没有相关的分析给我参考下",
+    "true_intent": "美妆产品",
+    "pred_intent": "美妆品类",
+    "confidence": 0.5146633279762853
+  },
+  {
+    "text": "后天气丹套装现在的拿货价大概多少",
+    "true_intent": "美妆产品",
+    "pred_intent": "未知意图",
+    "confidence": 0.46869979385192506
+  },
+  {
+    "text": "高姿小黄帽防晒最近的销量是不是涨了很多",
+    "true_intent": "美妆产品",
+    "pred_intent": "美妆品类",
+    "confidence": 0.8874937668823463
+  },
+  {
+    "text": "百雀羚在得物表现",
+    "true_intent": "美妆品牌",
+    "pred_intent": "美妆产品",
+    "confidence": 0.41947348649391425
+  },
+  {
+    "text": "酵色最近卖得好不好",
+    "true_intent": "美妆品牌",
+    "pred_intent": "美妆产品",
+    "confidence": 0.7503018189372676
+  },
+  {
+    "text": "Sail status of waterproof eyeliners on secondary market pls",
+    "true_intent": "美妆品类",
+    "pred_intent": "未知意图",
+    "confidence": 0.5156190874486996
+  },
+  {
+    "text": "最近得物上防晒类目的销量是不是暴涨啊",
+    "true_intent": "美妆二级市场",
+    "pred_intent": "美妆品类",
+    "confidence": 0.9466530403003959
+  },
+  {
+    "text": "毕生之研最近是不是出新品了",
+    "true_intent": "美妆品牌",
+    "pred_intent": "美妆品类",
+    "confidence": 0.5545661228086991
+  },
+  {
+    "text": "相宜本草红景天系列是不是主打美白的啊",
+    "true_intent": "美妆品牌",
+    "pred_intent": "美妆产品",
+    "confidence": 0.7451188534859313
+  },
+  {
+    "text": "眼影盘近三个月的销售明细给我下",
+    "true_intent": "美妆品类",
+    "pred_intent": "美妆产品",
+    "confidence": 0.5736690074181321
+  },
+  {
+    "text": "美妆二手市场冷还是热",
+    "true_intent": "美妆二级市场",
+    "pred_intent": "美妆品类",
+    "confidence": 0.4236641071280783
+  },
+  {
+    "text": "得物美壮二级市场最近行情好不好啊",
+    "true_intent": "美妆二级市场",
+    "pred_intent": "美妆品牌",
+    "confidence": 0.3443196636921378
+  },
+  {
+    "text": "至本舒颜修护洁面乳现在是不是全网都在推",
+    "true_intent": "美妆产品",
+    "pred_intent": "美妆品类",
+    "confidence": 0.5521014114207754
+  },
+  {
+    "text": "How's INTO YOU doing compared to other domestic lip makeup brands recently?",
+    "true_intent": "美妆品牌",
+    "pred_intent": "美妆品类",
+    "confidence": 0.6840606408114778
+  },
+  {
+    "text": "得物上现在彩妆和护肤哪个品类卖的更好啊",
+    "true_intent": "美妆二级市场",
+    "pred_intent": "美妆品类",
+    "confidence": 0.8153051348731344
+  },
+  {
+    "text": "安热沙和高姿的防晒品牌哪个销量更高最近",
+    "true_intent": "美妆品牌",
+    "pred_intent": "美妆品类",
+    "confidence": 0.5628976824416642
+  },
+  {
+    "text": "啥品类的美妆最近卖的火",
+    "true_intent": "美妆品类",
+    "pred_intent": "美妆二级市场",
+    "confidence": 0.47442674051989003
+  },
+  {
+    "text": "得物美妆近况",
+    "true_intent": "美妆二级市场",
+    "pred_intent": "美妆品牌",
+    "confidence": 0.5738180039236145
+  },
+  {
+    "text": "口洪最近的热门色号有哪些",
+    "true_intent": "美妆品类",
+    "pred_intent": "美妆品牌",
+    "confidence": 0.47570517666161266
+  },
+  {
+    "text": "小众美妆品牌最近的整体销售情况咋样",
+    "true_intent": "美妆品牌",
+    "pred_intent": "美妆二级市场",
+    "confidence": 0.8260828263617347
+  },
+  {
+    "text": "免洗喷雾最近的货量足不足",
+    "true_intent": "美妆品类",
+    "pred_intent": "美妆产品",
+    "confidence": 0.7970820653176403
+  },
+  {
+    "text": "得物上面卖的衣服质量好不好",
+    "true_intent": "未知意图",
+    "pred_intent": "美妆二级市场",
+    "confidence": 0.4669968538147625
+  },
+  {
+    "text": "干皮品类行情",
+    "true_intent": "美妆品类",
+    "pred_intent": "未知意图",
+    "confidence": 0.8869585877006806
+  },
+  {
+    "text": "雅漾大喷最近的销售趋势是啥样的",
+    "true_intent": "美妆产品",
+    "pred_intent": "美妆品牌",
+    "confidence": 0.7909918033386135
+  },
+  {
+    "text": "得物热度",
+    "true_intent": "未知意图",
+    "pred_intent": "美妆品类",
+    "confidence": 0.34490952665584557
+  },
+  {
+    "text": "全能乳液行情",
+    "true_intent": "美妆产品",
+    "pred_intent": "美妆品类",
+    "confidence": 0.7276816011170443
+  },
+  {
+    "text": "苏菲娜这个牌子最近卖的好不好",
+    "true_intent": "美妆品牌",
+    "pred_intent": "美妆产品",
+    "confidence": 0.589061928674871
+  },
+  {
+    "text": "隔离数据",
+    "true_intent": "美妆品类",
+    "pred_intent": "未知意图",
+    "confidence": 0.7909157810050411
+  },
+  {
+    "text": "hold live的产品为啥这么便宜啊靠谱吗",
+    "true_intent": "美妆品牌",
+    "pred_intent": "美妆品类",
+    "confidence": 0.4021320974213514
+  },
+  {
+    "text": "欧莱雅在得物美妆二级市场表现如何",
+    "true_intent": "美妆品牌",
+    "pred_intent": "美妆二级市场",
+    "confidence": 0.526894223327917
+  },
+  {
+    "text": "半亩花田这个牌子的身体乳好用吗",
+    "true_intent": "美妆品牌",
+    "pred_intent": "美妆产品",
+    "confidence": 0.9046408218598796
+  },
+  {
+    "text": "What's the sales trend of matte lipsticks on Dewu lately?",
+    "true_intent": "美妆品类",
+    "pred_intent": "美妆产品",
+    "confidence": 0.40783508471605956
+  },
+  {
+    "text": "得物美妆卖家情况",
+    "true_intent": "美妆二级市场",
+    "pred_intent": "美妆品牌",
+    "confidence": 0.7029834588846575
+  },
+  {
+    "text": "最近得物上口红品类的销量排行是啥样的啊",
+    "true_intent": "美妆二级市场",
+    "pred_intent": "美妆品类",
+    "confidence": 0.9113766096585557
+  },
+  {
+    "text": "What's the sales data of acne treatment products on Dewu's beauty section?",
+    "true_intent": "美妆品类",
+    "pred_intent": "美妆品牌",
+    "confidence": 0.4091553371250369
+  },
+  {
+    "text": "我想问问哦，这几个季度国货小众美妆品牌的整体销售情况还有之后的趋势大概是啥样的呀",
+    "true_intent": "美妆品牌",
+    "pred_intent": "美妆二级市场",
+    "confidence": 0.8463786345009483
+  },
+  {
+    "text": "最近有没有什么新的美妆综艺啊",
+    "true_intent": "未知意图",
+    "pred_intent": "美妆二级市场",
+    "confidence": 0.7223188784000656
+  },
+  {
+    "text": "YSL小金条21号最近的热度还高吗",
+    "true_intent": "美妆产品",
+    "pred_intent": "美妆品牌",
+    "confidence": 0.522002875687176
+  },
+  {
+    "text": "洁面行情",
+    "true_intent": "美妆品类",
+    "pred_intent": "未知意图",
+    "confidence": 0.5770529929062854
+  },
+  {
+    "text": "修丽可色修现在是不是很多医美机构都在推",
+    "true_intent": "美妆产品",
+    "pred_intent": "美妆品类",
+    "confidence": 0.6779816245027658
+  },
+  {
+    "text": "健康水现状",
+    "true_intent": "美妆产品",
+    "pred_intent": "未知意图",
+    "confidence": 0.4405472541831627
+  },
+  {
+    "text": "哦我问下理肤泉现在的市场情况哈",
+    "true_intent": "美妆品牌",
+    "pred_intent": "美妆品类",
+    "confidence": 0.9670023624043566
+  }
+]

@@ -1,0 +1,89 @@
+# 意图识别 API - 配置文件
+# 直接修改本文件即可，敏感项（api_key）请勿提交到版本库
+
+server:
+  host: "0.0.0.0"
+  port: 8000
+
+# 规则匹配：关键词来源 excel | database | config
+rules:
+  keyword_source: "excel"   # config 时使用下方 keywords；excel 时用 excel_path
+  excel_path: "data/kw_intent_df.xlsx"
+  excel_sheet: "Sheet1"
+  excel_intent_column: "intent"
+  excel_keyword_column: "keywords"
+  database_url: "sqlite:///data/intent.db"
+  database_table: "keywords"
+  database_intent_column: "intent"
+  database_keyword_column: "keyword"
+  match_mode: "contains"     # exact | contains | regex
+  case_sensitive: false
+  # keyword_source=config 时的内联关键词
+  keywords:
+    - intent: "查询余额"
+      keyword: "余额"
+    - intent: "查询余额"
+      keyword: "还有多少钱"
+    - intent: "转账"
+      keyword: "转账"
+    - intent: "客服"
+      keyword: "人工"
+    - intent: "客服"
+      keyword: "客服"
+    - intent: "还款"
+      keyword: "还款"
+    - intent: "办卡"
+      keyword: "办卡"
+
+# Embedding + 机器学习（意图中心与分类器共用 embedding_model）
+ml:
+  embedding_model: "paraphrase-multilingual-MiniLM-L12-v2"
+  use_centroid: false          # true: 意图中心+余弦相似度匹配；false: 使用分类器
+  centroid_threshold: 0.5      # 相似度低于此阈值判为未知意图
+  centroid_path: "models/centroids.npy"
+  cluster_model_path: "models/cluster.pkl"
+  classifier_model_path: "models/classifier.pkl"
+  label_encoder_path: "models/labels.pkl"
+  embedding_cache_path: "models/embeddings.npy"
+  min_confidence: 0.5
+  # 微调深度学习模型（需先运行 scripts/train_finetune_intent.py）
+  use_finetuned: false
+  finetuned_model_path: "models/finetuned_intent"
+  finetuned_base_model: "hfl/chinese-bert-wwm-ext"
+
+# LLM 复杂意图（规则/ML 置信度不足时调用）
+llm:
+  api_base: "https://api.openai.com/v1"
+  api_key: ""                # 设置你的 API Key，不填则仅用规则+ML
+  model: "gpt-3.5-turbo"
+  max_tokens: 256
+  rule_confidence_threshold: 0.7
+  confirm_threshold: 0.6
+
+# 多轮确认
+confirmation:
+  enabled: true
+  max_retries: 2
+
+# Qwen 文本与多模态 Embedding API（DashScope/百炼）
+qwen_embedding:
+  api_key: ""
+  text_base_url: "https://dashscope.aliyuncs.com/compatible-mode/v1"
+  text_model: "text-embedding-v4"
+  text_dimensions: 1024
+  multimodal_base_url: "https://dashscope.aliyuncs.com/api/v1/services/embeddings/multimodal-embedding/multimodal-embedding"
+  multimodal_model: "qwen3-vl-embedding"
+  multimodal_dimension: 1024
+  multimodal_fps: null
+  multimodal_instruct: null
+
+# 火山方舟大模型 API（意图样本生成：python -m doubao_intent_sample.generate_samples）
+doubao_intent:
+  api_key: "0109c1dc-c2f8-49e9-8e55-7f314e16169c"   # 火山方舟控制台中的 API Key 原文
+  api_key_base64: false
+  api_base: "https://ark.cn-beijing.volces.com/api/v3"
+  model: "doubao-seed-2-0-pro-260215"
+  max_tokens: 8192
+  temperature: 0.7
+  timeout: 600               # 请求超时秒数，生成长文本可适当增大
+  stream: true               # 流式返回，逐字输出回复
